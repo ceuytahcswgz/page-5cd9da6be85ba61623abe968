@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://p-49141de3ee.bpyhyid.cn/sitemap.xml
